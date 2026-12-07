@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store Gallery | FAMILY SHOPPING WORLD, Durgapur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Banner -->
+  <div class="top-banner">
+    <div class="container top-banner-inner">
+      <div class="banner-left">
+        <span id="storeStatusBadge" class="status-pill status-open">
+          <span class="dot"></span> Open Now
+        </span>
+        <span class="banner-text">8:30 AM – 9:30 PM &bull; Open on All Days</span>
+      </div>
+      <div class="banner-right">
+        <span>Parking Area Right in Front of Store</span>
+        <span class="divider">|</span>
+        <span>Home Delivery in 4–5 km Radius</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <div ><img src="logo.png" width="250" height="80"></div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products &amp; Prices</a>
+        <a href="gallery.html" class="active">Store Gallery</a>
+        <a href="delivery.html">Order on Call</a>
+        <a href="contact.html">Location &amp; Map</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-list-toggle" id="openListBtn" aria-label="Open Call List">
+          <span>Call List</span>
+          <span class="badge-count" id="listCountBadge">0</span>
+        </button>
+       
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Multi-Page Nav Bar -->
+  <nav class="mobile-nav-strip" aria-label="Mobile Navigation">
+    <div class="container">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products &amp; Prices</a>
+      <a href="gallery.html" class="active">Store Gallery</a>
+      <a href="delivery.html">Order on Call</a>
+      <a href="contact.html">Location &amp; Map</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="amber-pill">TOUR OUR DURGAPUR STORE</span>
+        <h2>Store Sections &amp; Visual Gallery</h2>
+        <p>Browse photos across different sections of <strong>FAMILY SHOPPING WORLD</strong> beside Jora Hath Circle, City Centre, Durgapur — from front parking and grocery aisles to Amul ice cream freezers and festive lighting.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">EXPLORE BY SECTION</span>
+            <h2>Walk Through Store Departments</h2>
+            <p class="section-desc">Filter by store section or click any photo card to view it larger.</p>
+          </div>
+          <a href="products.html" class="btn-directions">Shop Catalog &rarr;</a>
+        </div>
+
+        <div class="gallery-filter-bar" id="galleryFilterBar" role="tablist"></div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal for Enlarged Section View -->
+  <div class="lightbox-backdrop" id="lightboxBackdrop" hidden>
+    <div class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div class="lightbox-top">
+        <h3 id="lightboxTitle">Store Section Photo</h3>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo view">&times;</button>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage"></div>
+      <div class="lightbox-caption">
+        <p id="lightboxDesc"></p>
+        <a href="tel:+919832230329" class="btn-call-primary">Call +91 9832230329</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <div class="logo-badge amber-bg">FSW</div>
+          <div>
+            <h3>FAMILY SHOPPING WORLD</h3>
+            <span>City Centre, Durgapur</span>
+          </div>
+        </div>
+        <p>Your friendly offline neighbourhood store for daily groceries, juices, traditional sweets, Amul ice creams, personal care, and festive lighting.</p>
+        <div class="footer-badges">
+          <span>Offline Store</span>
+          <span>Order on Call</span>
+          <span>4–5 km Delivery</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products &amp; Price Catalog</a></li>
+          <li><a href="delivery.html">Order on Call &amp; Delivery</a></li>
+          <li><a href="contact.html">Store Location &amp; Map</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Store Timings &amp; Service</h4>
+        <ul>
+          <li><strong>Hours:</strong> 8:30 AM – 9:30 PM</li>
+          <li><strong>Open:</strong> All 7 Days of the Week</li>
+          <li><strong>Parking:</strong> Available right in front of store</li>
+          <li><strong>Delivery:</strong> Within 4–5 km radius</li>
+          <li><strong>Phone:</strong> <a href="tel:+919832230329">+91 9832230329</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Store Address</h4>
+        <p>Family Shopping World, Kali Mandir Road, Bengal Ambuja Street, beside Jora Hath Circle, City Centre, Durgapur, West Bengal – 713216</p>
+        <p class="footer-coords">Grid: 23.5383217 N, 87.3077381 E</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 FAMILY SHOPPING WORLD, Durgapur. All rights reserved.</span>
+        <span>Order on Call: <a href="tel:+919832230329">+91 9832230329</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-sticky-bar">
+    <button type="button" class="mobile-list-btn" id="mobileListBtn">
+      Call List (<span id="mobileListCount">0</span>)
+    </button>
+    <a href="tel:+919832230329" class="mobile-call-btn">
+      Call Store: +91 9832230329
+    </a>
+  </div>
+
+  <!-- Slide-out Call List Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="call-drawer" id="callDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h3>Your Call-Order List</h3>
+        <p>Read these items when calling +91 9832230329</p>
+      </div>
+      <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer">
+      <div class="drawer-total-row">
+        <span>Estimated Total (<span id="drawerItemCount">0</span> items)</span>
+        <strong id="drawerTotalAmount">₹0</strong>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" class="btn-clear-list" id="clearListBtn">Clear List</button>
+        <a href="tel:+919832230329" class="btn-drawer-call">Call +91 9832230329</a>
+      </div>
+    </div>
+  </aside>
+
+  <script src="catalog.js"></script>
+  <script>
+    const STORE_SECTIONS = [
+      {
+        id: "front-parking",
+        section: "Storefront & Parking",
+        title: "Front Entrance & Dedicated Parking Area",
+        desc: "Located beside Jora Hath Circle on Kali Mandir Road, Bengal Ambuja Street with parking right in front of the store.",
+        badge: "Front Parking",
+        linkText: "View Location & Map",
+        linkHref: "contact.html",
+        image:"pics/storefront.jpeg"
+      },
+      {
+        id: "beverages-aisle",
+        section: "Beverages & Juices",
+        title: "Fruit Juices, Sodas & Energy Drinks Rack",
+        desc: "Stocked with Real Fruit Power 1L juices (Mango, Apple, Orange, Litchi, Mixed Fruit), Kinley Soda, and Red Bull.",
+        badge: "10 Listed Items",
+        linkText: "Shop Beverages",
+        linkHref: "products.html?cat=beverages",
+                image:"pics/juices.jpeg"
+
+      },
+      {
+        id: "sweets-corner",
+        section: "Sweets & Bakery",
+        title: "Festive Sweets, Gulab Jamun, Rasgulla & Dry Fruits",
+        desc: "Anmol sweets, Haldiram's Taj Petha, MTR Coconut Burfi, and Royal Panchmewa dry fruit mix ready for family occasions.",
+        badge: "6 Listed Items",
+        linkText: "Shop Sweets",
+        linkHref: "products.html?cat=sweets",
+        image:"pics/bakery.jpeg"
+      },
+      {
+        id: "cooking-dairy",
+        section: "Grocery & Dairy",
+        title: "Cooking Essentials &  Dairy Products",
+        desc: "Daily kitchen staples including Aashirvaad Multigrain & Sharbati Atta alongside chilled Amul Pure Milk Cheese Slices.",
+        badge: "3 Listed Items",
+        linkText: "Shop Grocery & Dairy",
+        linkHref: "products.html?cat=cooking",
+        image:"pics/dairy.jpeg"
+      },
+      {
+        id: "ice-cream-freezer",
+        section: "Ice Creams",
+        title: "Amul Ice Cream & Frozen Dessert Freezers",
+        desc: "24 Amul varieties including 1L Tubs (Butterscotch Gold, Choco Chip, Rajbhog, Tender Coconut), Tricones, Cups, and Kulfis.",
+        badge: "24 Listed Items",
+        linkText: "Shop  Ice Creams",
+        linkHref: "products.html?cat=icecream",
+        image:"pics/icecream.jpeg"
+
+      },
+      {
+        id: "festive-lights",
+        section: "Home & Festive Lights",
+        title: "Decoratives & Gifting",
+        desc: "Gits, Puses, decorative items, wall hangings, toys for kids, stationaries and art pieces",
+        badge: "8 Listed Items",
+        linkText: "Shop Festive Lights",
+        linkHref: "products.html?cat=home",
+        image:"pics/imported.jpeg"
+
+      },
+      {
+        id: "personal-care",
+        section: "Personal Care",
+        title: "Oral Care, Hair Care & Body Lotion Shelves",
+        desc: "Colgate & Dabur toothpastes, Sunsilk shampoos, and Nivea Aloe Hydration Body Lotion for everyday personal care.",
+        badge: "13 Listed Items",
+        linkText: "Shop Personal Care",
+        linkHref: "products.html?cat=personal",
+        image:"pics/moisturisers.jpeg"
+
+      },
+      {
+        id: "more-departments",
+        section: "More Departments",
+        title: "Puja Needs, Sauces & Masalas, and Snacks",
+        desc: "Additional everyday departments stocked in-store — call +91 9832230329 to include items in your 4–5 km home delivery.",
+        badge: "In-Store Extras",
+        linkText: "Order on Call",
+        linkHref: "delivery.html",
+        image:"pics/masala.jpeg"
+
+      }
+    ];
+
+    let activeGallerySection = "all";
+
+    function renderGalleryFilters() {
+      const bar = document.getElementById("galleryFilterBar");
+      if (!bar) return;
+      const sections = ["all", ...STORE_SECTIONS.map(s => s.section)];
+      bar.innerHTML = sections.map(sec => {
+        const label = sec === "all" ? `All Store Sections (${STORE_SECTIONS.length})` : sec;
+        const isActive = activeGallerySection === sec;
+        return `<button type="button" class="gallery-filter-btn ${isActive ? "active" : ""}" data-sec="${sec}">${label}</button>`;
+      }).join("");
+
+      bar.querySelectorAll(".gallery-filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeGallerySection = btn.dataset.sec;
+          renderGalleryFilters();
+          renderGalleryGrid();
+        });
+      });
+    }
+
+    function openLightbox(itemId) {
+      const item = STORE_SECTIONS.find(s => s.id === itemId);
+      if (!item) return;
+      document.getElementById("lightboxTitle").textContent = `${item.title} (${item.section})`;
+      document.getElementById("lightboxStage").innerHTML = `<img src="${item.image}" alt="${item.title}"/>` ;
+      document.getElementById("lightboxDesc").textContent = item.desc;
+      document.getElementById("lightboxBackdrop").hidden = false;
+    }
+
+    function renderGalleryGrid() {
+      const grid = document.getElementById("galleryGrid");
+      if (!grid) return;
+      const list = STORE_SECTIONS.filter(s => activeGallerySection === "all" || s.section === activeGallerySection);
+      grid.innerHTML = list.map(item => `
+        <article class="gallery-card">
+          <div class="gallery-photo-frame" onclick="openLightbox('${item.id}')">
+            <img src="${item.image}" alt="${item.title}" loading="lazy" />
+            <span class="gallery-section-tag">${item.badge}</span>
+            <button type="button" class="gallery-zoom-btn" onclick="event.stopPropagation(); openLightbox('${item.id}')">View Larger</button>
+          </div>
+          <div class="gallery-card-body">
+            <h3>${item.title}</h3>
+            <p>${item.desc}</p>
+            <div class="gallery-card-meta">
+              <span>${item.section}</span>
+              <a href="${item.linkHref}">${item.linkText} &rarr;</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderGalleryFilters();
+      renderGalleryGrid();
+
+      const backdrop = document.getElementById("lightboxBackdrop");
+      const closeBtn = document.getElementById("lightboxClose");
+      if (closeBtn && backdrop) {
+        closeBtn.addEventListener("click", () => { backdrop.hidden = true; });
+        backdrop.addEventListener("click", e => {
+          if (e.target === backdrop) backdrop.hidden = true;
+        });
+      }
+    });
+  </script>
+</body>
+</html>
